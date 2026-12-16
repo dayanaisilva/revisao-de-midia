@@ -37,7 +37,7 @@
 <div class="footer">Auditoria diagnóstica · A revisão humana continua necessária para pendências e exceções.</div></main></div>
 <script>
 'use strict';
-const API_ENABLED=false; // Ativar somente após publicação e autorização do webhook.
+const API_ENABLED=true; // Webhook protegido publicado para homologação.
 const API_URL='https://loggiadigital.app.n8n.cloud/webhook/auditor-sicoob-v3-api';
 const $=id=>document.getElementById(id);
 const form=$('audit-form'),submit=$('submit'),msg=$('message'),pwd=$('password');
